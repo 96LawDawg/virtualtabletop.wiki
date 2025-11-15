@@ -117,6 +117,34 @@ When clicking on a Sidebar button, the Text Area will be filled with information
 
 ## Widgets Sidebar Button
 
+When the Widgets Sidebar button is selected, a screen similar to the following is displayed.
+
+(upload image here)
+
+The functionality can be divided into the top section with the filter, the "On The Server" area, and the "In Local Storage" area, each of which is discussed below. The widgets that are saved on the local server are available in any rooms you use on VTT from that device. To ensure your favorite collections of customized widgets are always available, use the instructions below to download and save them offline.
+
+**Filter**
+
+Typing into the filter bar will limit the items that are displayed on the screen to those that match the filter either in the name or type of widget.
+
+The first two buttons to the right of the filter bar sort the displayed widgets into either a list view, or a grid view.
+
+The next button is greyed out when no widget is selected or when multiple widgets are selected. When a single widget is selected, pressing the button will add that widget to local storage area. The button is greyed out when multiple widgets are selected.
+
+The last button, "edit widgets" creates several changes to the user interface.  In the "On The Server" section, you can press the download icon on the blue bar to download all of the widgets to JSON. Or press the individual download icons next to each widget to download an individual icon's JSON.  In the "In Local Storage" area, you have the same options plus: you can upload saved JSON, delete saved widgets, or rename saved widgets. If you upload widgets, they will be added to the existing ones (but duplicates of the same widgets will not be created).
+
+**On The Server**
+
+The widgets are divided into groups that match those in the Add Widget overlay from the Top Toolbar. Clicking the group name will alternately collapse or expand the list. To add a widget to the room, there are two methods.  Clicking the "+" button will place the widget in a predetermined location. Or click and drag the widget label to and drop it into the room. Dropping onto another widget such as a holder will not cause the dropped widget to become a child of the holder.
+
+**In Local Storage**
+
+The buttons on the right side of the blue bar sort the widgets by time, name, or type. Click the same button again to swap between ascending and descending sort order. Groups of widgets will also be sorted by name but always at the top before individual widgets.
+
+Use the "+" to add a widget to the room. This will add the widget to the location it was at when it was saved. Or drag the widget label and drop it into the room. Although you cannot see previews of widgets in local storage like you can for widgets on the server, when you drag and drop, you do get to see 
+what the widget looks like.
+
+You can create groups of local server widgets. To do this, drag a widget to the "+ New Group" area at the bottom and give the group a name. To add other widgets to a group you have already created, drag their label to the group name. You have to drag the widget to the gray area that contains the group name, then you will see the option to drop it in.
 
 ## JSON Editor
 
