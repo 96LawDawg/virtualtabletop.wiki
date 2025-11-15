@@ -3,7 +3,7 @@ Edit Mode provides the ability to directly edit the JSON defining all the game e
 
 * [[Overview|Edit-Mode#Overview]]
 * [[Top Toolbar|Edit-Mode#Top-toolbar]]
-* [[Menu|Edit-Mode#Menu]]
+* [[Right Sidebar|Edit-Mode#Right-sidebar]]
 * [[JSON Editor|Edit-Mode#JSON-editor]]
 * [[Selecting widgets|Edit-Mode#Selecting-widgets]]
 * [[Widget Toolbar|Edit-Mode#Widget-toolbar]]
@@ -74,13 +74,13 @@ Across the top of the screen are icons that perform a variety of functions. If a
 
 ![22](https://github.com/user-attachments/assets/a026824f-bd7c-45c0-b8a6-0188819c7588) Open wiki
 
-## Menu
+## Right Sidebar
 
-When clicking on a Menu button, the Text Area will be filled with information based on which button you press. If you Ctrl-Shift-click (on PC; Mac not tested), the menu item you select will display on top of and cover the game area. This is a good way to view very detailed JSON or debug information. Also, if you click and hold and drag the menu label to the left, you will see dotted red lines dividing the Text Area into 4 separate areas. You can drop the menu label being dragged into one of those areas and customize your workspace. For example, in the image below, the JSON (including the blue and white buttons that are part of the JSON Editor) are in the top left, debug output in the top right, widget tree in the bottom left, and history in the bottom right. Finally, the size of the Text Area in relation to the Game Area can be changed by placing the mouse over the right edge of the visible room Game Area until the cursor changes to a double-ended arrow. Then drag that dividing line to resize the Game Area.
+When clicking on a Sidebar button, the Text Area will be filled with information based on which button you press. If you Ctrl-Shift-click (on PC; Mac not tested), the sidebar item you select will display on top of and cover the game area. This is a good way to view very detailed JSON or debug information. Also, if you click and hold and drag the sidebar label to the left, you will see dotted red lines dividing the Text Area into 4 separate areas. You can drop the sidebar label being dragged into one of those areas and customize your workspace. For example, in the image below, the JSON (including the blue and white buttons that are part of the JSON Editor) are in the top left, debug output in the top right, widget tree in the bottom left, and history in the bottom right. Finally, the size of the Text Area in relation to the Game Area can be changed by placing the mouse over the right edge of the visible room Game Area until the cursor changes to a double-ended arrow. Then drag that dividing line to resize the Game Area.
 
-![Menu](https://github.com/user-attachments/assets/f82f69ac-1630-4ecc-b733-ecfdab7d6f8f)
+![Sidebar](https://github.com/user-attachments/assets/f82f69ac-1630-4ecc-b733-ecfdab7d6f8f)
 
-* ![Menu1](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/367ef59d-2e26-4b52-8888-13cd49f32e9d) Operates in two different modes:
+* ![Sidebar1](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/367ef59d-2e26-4b52-8888-13cd49f32e9d) Operates in two different modes:
 1. When no widgets are selected. Select one of the radio button options to either generate a custom deck of cards by choosing suits and properties or by uploading individual images, groups of images, or tiles of images. After following the prompts, the deck will be added to the room (but not placed into a holder). You can also select the number of each type of card to immediately add to the room.
 2. When a widget is selected.
 
@@ -92,22 +92,24 @@ When clicking on a Menu button, the Text Area will be filled with information ba
 
 (Note:  Some changes in the deck manager are instant and some require you to push the apply changes button. Instant: adding or removing cards using +/- buttons; card default properties, and card properties if viewing a single card and not the whole deck. Button approval: card layers and edits to cardTypes properties on individual cards.
 
-* ![Menu2](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/b426ccf3-1b01-4c8e-a160-a46603e7adb3) The Text Area displays the history of the changes made in the room (through Edit Mode and regular game play). The list is not infinite, but should be sufficiently long to fix most issues. Click on any numbered row (that when possible, includes which player made the change and what widget was changed) to return the room to the state after the described action. You can click on a higher numbered row to return to a later state, but only up until a new change is made after returning to a past state. WARNING: the history operation may occasionally glitch. It is a best practice to make regular backups or saved states of your room.
+* ![Sidebar2](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/b426ccf3-1b01-4c8e-a160-a46603e7adb3) The Text Area displays the history of the changes made in the room (through Edit Mode and regular game play). The list is not infinite, but should be sufficiently long to fix most issues. Click on any numbered row (that when possible, includes which player made the change and what widget was changed) to return the room to the state after the described action. You can click on a higher numbered row to return to a later state, but only up until a new change is made after returning to a past state. WARNING: the history operation may occasionally glitch. It is a best practice to make regular backups or saved states of your room.
 
-* ![Menu3](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/e625e3a2-461b-4bc1-9fae-1efe3fd82ee4) Displays the JSON for the selected widget. More details on viewing and editing JSON are in several of the following sections.
+* ![Sidebar3](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/e625e3a2-461b-4bc1-9fae-1efe3fd82ee4) Displays the JSON for the selected widget. More details on viewing and editing JSON are in several of the following sections.
 
-* ![Menu4](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/5bf3c9b2-f993-4328-8be5-c90e41ebf59e) Displays a list of widgets in the room. The tree is displayed alphabetically, but widgets that are children of other widgets are listed under the parent. A filter bar is displayed at the top of the tree. Typing text there will limit the displayed widgets to those matching the typed text. The filter uses the widget id and widget type, so typing "button" will display any widgets of the `type` button or that have "button" anywhere in their `id`. Also, you can filter by properties. For example, type "text:small" will filter to only those widgets with a text property containing the word small. The tree displays the widget id in yellow and in parenthesis after that, the type in green and the x,y coordinates in purple. A widget with children will have a white arrow next to it. Click on the arrow to expand (or collapse) the list of child widgets.
+* ![Sidebar4](https://xxxxxxx) Displays options for adding widgets to the room and saving collections of widgets to local storage. More information about the Widgets Sidebar item is below.
 
-* ![Menu5](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/535e7169-0fda-4a0b-9c14-ac1e9b5c78d8) Displays the debug information for recently activated routines. See the [[Debug|Edit-Mode#Debug]] section below.
+* ![Sidebar5](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/5bf3c9b2-f993-4328-8be5-c90e41ebf59e) Displays a list of widgets in the room. The tree is displayed alphabetically, but widgets that are children of other widgets are listed under the parent. A filter bar is displayed at the top of the tree. Typing text there will limit the displayed widgets to those matching the typed text. The filter uses the widget id and widget type, so typing "button" will display any widgets of the `type` button or that have "button" anywhere in their `id`. Also, you can filter by properties. For example, type "text:small" will filter to only those widgets with a text property containing the word small. The tree displays the widget id in yellow and in parenthesis after that, the type in green and the x,y coordinates in purple. A widget with children will have a white arrow next to it. Click on the arrow to expand (or collapse) the list of child widgets.
 
-* ![Menu6](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/b9ae82e2-9f54-4b4f-8ced-2bde93681384) Allows you to download all assets (images) from the game to a zip file. Also allows you to easily compress most assets into smaller file size. After compression, remember to save your variant for the changes to become permanent.
+* ![Sidebar6](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/535e7169-0fda-4a0b-9c14-ac1e9b5c78d8) Displays the debug information for recently activated routines. See the [[Debug|Edit-Mode#Debug]] section below.
 
-* ![Menu7](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/89c72d1d-3140-48f4-ab24-787fe2208046) Has 3 features.
+* ![Sidebar7](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/b9ae82e2-9f54-4b4f-8ced-2bde93681384) Allows you to download all assets (images) from the game to a zip file. Also allows you to easily compress most assets into smaller file size. After compression, remember to save your variant for the changes to become permanent.
+
+* ![Sidebar8](https://github.com/ArnoldSmith86/virtualtabletop/assets/76912527/89c72d1d-3140-48f4-ab24-787fe2208046) Has 3 features.
 1. The first allows you to save the currently selected widget(s) and all of the child widgets to a buffer to transfer them to a different room. To use, go to the room with the widgets you want and select them in the Editor. Then click on the Toolbox menu button. On the following pop-up screen, click on the Save Widgets to Buffer button. Then go to the room you want (using the same browser, but it can be in a different tab), then click the Put Widgets into the Game button. If you click it more than once, the widgets will not be duplicated.
 2. The second allows you to search and replace text on all widgets in the room. Use this to change the name of a property or its value every place it appears in the room. Match case and Match whole word are checked by default. Use caution making changes without those buttons checked as you could inadvertently make changes in places you did not intend. You should usually be able to use the history Menu button to undo the changes.
 3. The third allows you to align a group of selected widgets in a circle.
 
-* ![Menu8](https://github.com/user-attachments/assets/135303f7-8bd1-49c1-ac4e-d01015edb37f) Has 3 features.
+* ![Sidebar9](https://github.com/user-attachments/assets/135303f7-8bd1-49c1-ac4e-d01015edb37f) Has 3 features.
 1. If [[Legacy Mode]] is active for the current game, a Legacy Mode section will be displayed. The yellow circle notification next to the gear icon shows how many legacy modes are currently active.
 2. UI settings allows you to change how other players' cursor indicators appear for the game variant. The same setting is used for all players.
 3. Global Room CSS allows custom CSS to be applied throughout the game variant. This uses traditional CSS syntax rather than the syntax needed for JSON. You can see samples of this at [[Useful Global CSS Snippets]].
