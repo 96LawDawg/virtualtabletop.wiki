@@ -121,7 +121,7 @@ When the Widgets Sidebar button is selected, a screen similar to the following i
 
 (upload image here)
 
-The features are  divided into three areas: the top section with the filter, the "On The Server" area, and the "In Local Storage" area, each of which is discussed below. The widgets that are saved on the local server are available in any rooms you use on VTT from that device. To ensure your favorite collections of customized widgets are always available or to transfer them to another device, use the instructions below to download and save them offline.
+The features are divided into three areas: the top section with the filter, the "On The Server" area, and the "In Local Storage" area, each of which is discussed below. The widgets that are saved on the local server are available in any rooms you use on VTT from that device. To ensure your favorite collections of customized widgets are always available or to transfer them to another device, use the instructions below to download and save them offline.
 
 **Filter**
 
@@ -131,7 +131,7 @@ The first two buttons to the right of the filter bar sort the displayed widgets 
 
 The next button is greyed out when no widget is selected or when multiple widgets are selected. When a single widget is selected, pressing the button will add that widget to local storage area.
 
-The last button, "edit widgets" creates several changes to the user interface.  In the "On The Server" section, you can press the download icon on the blue bar to download all of the widgets to JSON. Or press the individual download icons next to each widget to download an individual icon's JSON.  In the "In Local Storage" area, you have the same options plus: you can upload saved widget JSON files, delete saved widgets, or rename saved widgets. If you upload widgets, they will be added to the existing ones (but duplicates of the same widgets will not be created).
+The last button, "edit widgets" creates several changes to the user interface.  In the "On The Server" section, you can press the download icon on the blue bar to download all of the widgets to JSON. Or press the individual download icons next to each widget to download an individual icon's JSON.  In the "In Local Storage" area, you have the same options plus: you can upload saved widget JSON files, delete saved widgets, rename saved widgets, or mark widgets as unique. If you upload widgets, they will be added to the existing ones (but duplicates of the same widgets will not be created). Widgets marked as unique will display with a red star next to their type. This is a reminder that there should probably only be one of those widgets per room.
 
 **On The Server**
 
@@ -144,6 +144,8 @@ The buttons on the right side of the blue bar sort the widgets by time, name, or
 Use the "+" button to add a widget to the room. This will add the widget to the location it was at when it was saved. Or drag the widget label and drop it into the room. Although you cannot see previews of widgets in local storage like you can for widgets on the server, when you drag and drop, you do get to see what the widget looks like.
 
 You can create groups of local server widgets. To do this, drag a widget to the "+ New Group" area at the bottom and give the group a name. To add other widgets to a group you have already created, drag the label to the grey area bar that has the group name.
+
+Widgets added to local storage can also have an `addToRoomRoutine`. This is not included in the list of available buttons in the JSON Editor due to the limited purpose of this routine. The routine activates when the widget is added to the room from the Widgets Sidebar and then the routine is deleted.
 
 ## JSON Editor
 
