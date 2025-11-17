@@ -145,7 +145,7 @@ Use the "+" button to add a widget to the room. This will add the widget to the 
 
 You can create groups of local server widgets. To do this, drag a widget to the "+ New Group" area at the bottom and give the group a name. To add other widgets to a group you have already created, drag the label to the grey area bar that has the group name.
 
-Widgets added to local storage can also have an `addToRoomRoutine`. This is not included in the list of available buttons in the JSON Editor due to the limited purpose of this routine. The routine activates when the widget is added to the room from the Widgets Sidebar and then the routine is deleted.
+Widgets added to local storage can also have an `addToRoomRoutine`. If a widget has this, it will display with an orange star next to its type. This routine is not included in the list of available context-sensitive buttons in the JSON Editor due to the limited purpose of this routine. The routine activates when the widget is added to the room from the Widgets Sidebar and then the routine is deleted from the widget that gets added.
 
 ## JSON Editor
 
